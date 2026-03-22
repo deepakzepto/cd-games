@@ -1,0 +1,4 @@
+# Setup:  python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+# Run:     .venv/bin/streamlit run app.py   (or ./run.sh)
+streamlit>=1.35.0
+openai>=1.30.0
